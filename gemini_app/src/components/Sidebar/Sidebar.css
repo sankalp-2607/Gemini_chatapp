@@ -1,10 +1,12 @@
-.sidebar{
-    min-height: 100vh;
-    display: inline-flex;
-    flex-direction: column;
-    justify-content: space-between;
-    background-color: #f0f4f9;
-    padding: 25px 15px;
+.sidebar {
+  width: 260px;
+  min-height: 100vh;
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #f0f4f9;
+  padding: 25px 15px;
+  flex-shrink: 0;
 }
 
 
@@ -67,4 +69,45 @@
 .sidebar .bottom-item{
     padding-right: 10px;
     cursor: pointer;
+}
+
+.sidebar .new-chat,
+.sidebar .recent-entry,
+.sidebar .bottom-item,
+.sidebar .menu {
+  cursor: pointer;
+}
+
+
+.sidebar .bottom-item:hover {
+  background-color: #e2e6eb;
+  border-radius: 50px;
+}
+
+.sidebar p {
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+
+.sidebar .new-chat p,
+.sidebar .bottom-item p {
+  white-space: nowrap;
+}
+
+
+.sidebar .active {
+  background-color: #dce1ea;
+  font-weight: 500;
+}
+
+.sidebar.expanded {
+  width: 260px;
+}
+
+.sidebar.collapsed {
+  width: 70px;
+  padding: 25px 10px;
+}
+.sidebar {
+  transition: width 0.25s ease;
 }
